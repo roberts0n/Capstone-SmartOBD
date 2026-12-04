@@ -1,0 +1,22 @@
+project_id = "Obd2Demo"
+
+[functions.crear-usuario-taller]
+verify_jwt = true
+
+[functions.cambiar-password-inicial]
+verify_jwt = true
+
+[functions.consultar-vehiculo-vin]
+verify_jwt = true
+
+[functions.conversar-caso]
+verify_jwt = true
+
+[functions.transcribir-consulta]
+verify_jwt = true
+
+[functions.recomendar-mecanico]
+verify_jwt = true
+
+[functions.gestionar-personal-taller]
+verify_jwt = true
